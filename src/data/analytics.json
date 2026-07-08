@@ -1,0 +1,28 @@
+{
+  "summary": { "totalEngagement": 42800, "totalReach": 1245870, "impressions": 3876240, "engagementRate": 4.2 },
+  "engagementOverview": [
+    { "month": "June", "instagram": 1200, "facebook": 980, "linkedin": 560, "pinterest": 340, "youtube": 290 },
+    { "month": "July", "instagram": 1500, "facebook": 1100, "linkedin": 680, "pinterest": 420, "youtube": 350 },
+    { "month": "August", "instagram": 1800, "facebook": 1300, "linkedin": 800, "pinterest": 510, "youtube": 430 }
+  ],
+  "followerGrowth": [
+    { "date": "Apr 21", "followers": 28000, "reach": 12000 },
+    { "date": "Apr 27", "followers": 32000, "reach": 18000 },
+    { "date": "May 3", "followers": 38000, "reach": 22000 },
+    { "date": "May 9", "followers": 42000, "reach": 28000 },
+    { "date": "May 15", "followers": 47000, "reach": 35000 }
+  ],
+  "platformDistribution": [
+    { "name": "Instagram", "value": 750, "color": "#E1306C" },
+    { "name": "Facebook", "value": 280, "color": "#1877F2" },
+    { "name": "LinkedIn", "value": 190, "color": "#0A66C2" },
+    { "name": "YouTube", "value": 120, "color": "#FF0000" },
+    { "name": "Pinterest", "value": 60, "color": "#E60023" }
+  ],
+  "topPosts": [
+    { "id": "p1", "title": "Summer Collection Reel", "platform": "instagram", "engagement": "42.8K", "reach": "180K" },
+    { "id": "p2", "title": "Product Launch Video", "platform": "youtube", "engagement": "42.5K", "reach": "165K" },
+    { "id": "p3", "title": "Behind the Scenes", "platform": "instagram", "engagement": "38.2K", "reach": "142K" },
+    { "id": "p4", "title": "Industry Insight Thread", "platform": "linkedin", "engagement": "28.1K", "reach": "98K" }
+  ]
+}

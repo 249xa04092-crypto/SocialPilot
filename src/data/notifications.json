@@ -1,0 +1,12 @@
+[
+  { "id": "n1", "type": "success", "title": "Post Published", "message": "Your post 'Summer Collection Reel' has been successfully published to Instagram.", "createdAt": "2024-05-18T10:05:00Z", "read": false, "category": "post" },
+  { "id": "n2", "type": "error", "title": "Publishing Failed", "message": "Failed to publish 'Customer Testimonial' to LinkedIn. API token expired.", "createdAt": "2024-05-18T10:00:00Z", "read": false, "category": "post" },
+  { "id": "n3", "type": "warning", "title": "Account Disconnected", "message": "Your Twitter account connection has expired. Please reconnect to continue scheduling.", "createdAt": "2024-05-18T08:30:00Z", "read": true, "category": "account" },
+  { "id": "n4", "type": "info", "title": "Campaign Started", "message": "Campaign 'Summer Launch 2024' has started automatically.", "createdAt": "2024-05-01T00:01:00Z", "read": true, "category": "campaign" },
+  { "id": "n5", "type": "info", "title": "New Team Member", "message": "Sarah Jenkins has joined the 'Marketing Team'.", "createdAt": "2024-04-28T14:20:00Z", "read": true, "category": "team" },
+  { "id": "n6", "type": "success", "title": "Report Generated", "message": "Your weekly performance report is ready to download.", "createdAt": "2024-04-25T09:00:00Z", "read": true, "category": "report" },
+  { "id": "n7", "type": "success", "title": "Milestone Reached", "message": "Congratulations! Your Instagram account reached 85,000 followers.", "createdAt": "2024-04-20T16:45:00Z", "read": true, "category": "account" },
+  { "id": "n8", "type": "warning", "title": "Low Budget Alert", "message": "Campaign 'Product Updates Q2' has used 90% of its budget.", "createdAt": "2024-04-18T11:15:00Z", "read": true, "category": "campaign" },
+  { "id": "n9", "type": "info", "title": "Post Pending Approval", "message": "Alex sent a new post 'New Feature Sneak Peek' for approval.", "createdAt": "2024-04-15T13:30:00Z", "read": true, "category": "post" },
+  { "id": "n10", "type": "success", "title": "System Update", "message": "SocialPilot has been updated to version 2.4. Check out the new features!", "createdAt": "2024-04-10T08:00:00Z", "read": true, "category": "system" }
+]

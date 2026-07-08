@@ -1,0 +1,8 @@
+[
+  { "id": "a1", "platform": "facebook", "handle": "@socialpilot_fb", "displayName": "SocialPilot Official", "followers": 125000, "posts": 450, "reach": 580000, "lastSync": "2024-05-18T08:30:00Z", "status": "connected", "avatarColor": "#1877F2" },
+  { "id": "a2", "platform": "instagram", "handle": "@socialpilot", "displayName": "SocialPilot", "followers": 85000, "posts": 320, "reach": 420000, "lastSync": "2024-05-18T08:30:00Z", "status": "connected", "avatarColor": "#E1306C" },
+  { "id": "a3", "platform": "linkedin", "handle": "socialpilot-inc", "displayName": "SocialPilot Inc.", "followers": 42000, "posts": 180, "reach": 150000, "lastSync": "2024-05-18T08:30:00Z", "status": "connected", "avatarColor": "#0A66C2" },
+  { "id": "a4", "platform": "twitter", "handle": "@SocialPilot_App", "displayName": "SocialPilot Updates", "followers": 38000, "posts": 1200, "reach": 85000, "lastSync": "2024-05-18T08:30:00Z", "status": "expired", "avatarColor": "#000000" },
+  { "id": "a5", "platform": "youtube", "handle": "@SocialPilotVideo", "displayName": "SocialPilot Tutorials", "followers": 15000, "posts": 45, "reach": 210000, "lastSync": "2024-05-18T08:30:00Z", "status": "connected", "avatarColor": "#FF0000" },
+  { "id": "a6", "platform": "pinterest", "handle": "socialpilotboards", "displayName": "SocialPilot Ideas", "followers": 8500, "posts": 210, "reach": 45000, "lastSync": "2024-05-18T08:30:00Z", "status": "pending", "avatarColor": "#E60023" }
+]

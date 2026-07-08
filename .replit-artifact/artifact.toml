@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "SocialPilot"
+version = "1.0.0"
+id = "artifacts/socialpilot"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18560
+
+[services.development]
+run = "pnpm --filter @workspace/socialpilot run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/socialpilot", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/socialpilot/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18560"
+BASE_PATH = "/"
